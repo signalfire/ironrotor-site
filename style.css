@@ -106,8 +106,6 @@ h2.title { font-size: clamp(32px, 4.6vw, 50px); text-transform: uppercase; color
 .btn:hover { color: #1a1408; transform: translateY(-2px); box-shadow: 0 14px 34px rgba(242, 179, 61, .45); }
 .btn.ghost { color: var(--text); background: rgba(255,255,255,.08); box-shadow: none; border: 1px solid var(--line); }
 .btn.ghost:hover { color: #fff; background: rgba(255,255,255,.14); }
-.btn.soon { cursor: default; }
-.btn.soon:hover { transform: none; }
 .btn .stack { display: flex; flex-direction: column; line-height: 1.1; }
 .btn small { font: 600 12px var(--body); letter-spacing: .04em; text-transform: none; opacity: .8; }
 
@@ -133,7 +131,7 @@ h2.title { font-size: clamp(32px, 4.6vw, 50px); text-transform: uppercase; color
 
 /* Landscape phone frame around screenshots */
 .phone {
-  aspect-ratio: 2282 / 1206;
+  aspect-ratio: 2622 / 1206;
   border-radius: 34px; padding: 9px;
   background: linear-gradient(145deg, #2c323b, #0b0d10);
   box-shadow: 0 0 0 1.5px rgba(255,255,255,.12) inset, 0 30px 60px rgba(0,0,0,.5);
@@ -247,3 +245,11 @@ footer.site small { color: var(--muted); }
   h2.title { font-size: 28px; }
   .missions { grid-template-columns: 1fr; }
 }
+
+/* Apple's official App Store badge */
+.store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform .15s ease; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.store-badge:hover { transform: translateY(-2px); }
+.riptide-pack .store-badge { margin-top: 14px; }
+.riptide-pack .store-badge img { height: 48px; }
+@media (prefers-reduced-motion: reduce) { .store-badge:hover { transform: none; } }
